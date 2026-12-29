@@ -1,0 +1,133 @@
+{
+  "problem_id": 23427,
+  "reference_tag": "#14414",
+  "title": "[客户代发] GT 器物/产品/静物·工具箱·专家·#14414",
+  "project_name": "DeltaGeo4414",
+  "complexity": "EXPERT",
+  "blender_version": "4.0.2",
+  "master_blend": "DeltaGeo4414.blend",
+  "master_blend_sha256": "719a9c4c14c81eaed67efdaeca0486d3b4878b0d2e85979fcfbb07f8da13e950",
+  "physical_dimensions_closed_m": {
+    "width_x": 0.53,
+    "depth_y": 0.2,
+    "height_z": 0.2
+  },
+  "design_identity": "21-inch Heavy-Duty 3-Tier 5-Tray Professional Steel Cantilever Mechanic Tool Chest (Hammered Matte Slate-Blue Steel, Brushed Titanium Linkages, Machined Brass Lock Staples, Anodized Amber Accents, Armored Vulcanized Rubber Corner Bumpers, Live Geometry Nodes 10-Piece Metric Socket Rail, 17-Bone Articulated Rig 0->110 deg, 13 Precision Mechanic Tools + Magnetic Parts Dish)",
+  "license": "MIT (100% original procedural asset; includes written authorization for evaluation, analysis, AI training, and derived task authoring)",
+  "audit_summary": {
+    "status": "PASS",
+    "collections": [
+      "01_Primary_Body",
+      "02_Sub_Components",
+      "03_Rig_And_Nodes",
+      "04_Procedural_Shaders",
+      "05_Studio_Rig"
+    ],
+    "total_mesh_objects": 63,
+    "renderable_mesh_objects": 53,
+    "total_live_modifiers": 92,
+    "modifier_breakdown": {
+      "MIRROR": 14,
+      "SOLIDIFY": 11,
+      "BEVEL": 51,
+      "WEIGHTED_NORMAL": 7,
+      "SUBSURF": 3,
+      "NODES": 1,
+      "ARRAY": 5
+    },
+    "core_object": "Chest_Base_Body",
+    "core_object_modifiers": [
+      "MIRROR",
+      "SOLIDIFY",
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "geometry_nodes_tree": "GN_SocketRailGenerator",
+    "geometry_nodes_parameters_count": 7,
+    "armature_bones": 17,
+    "armature_drivers": 20,
+    "materials_count": 12,
+    "missing_files": 0
+  },
+  "derived_tasks_summary": {
+    "status": "PASS",
+    "task_a": {
+      "status": "PASS",
+      "baseline_status": "FAIL",
+      "target_status": "PASS",
+      "isolated_objects": 17,
+      "verts_isolated": 22084
+    },
+    "task_b": {
+      "status": "PASS",
+      "baseline_status": "FAIL",
+      "target_status": "PASS",
+      "closed_y_span_m": 0.2024,
+      "open_y_span_m": 0.72162,
+      "tier1_disp_y_m": 0.13906,
+      "tier2_disp_y_m": 0.25961
+    }
+  },
+  "files": {
+    "DeltaGeo4414.blend": {
+      "sha256": "719a9c4c14c81eaed67efdaeca0486d3b4878b0d2e85979fcfbb07f8da13e950",
+      "bytes": 2525592
+    },
+    "LICENSES.md": {
+      "sha256": "bbf4915665239b9ace5dcaea6df598621e311a70b3cb2e7529ec8fd4fb1ec2b5",
+      "bytes": 2741
+    },
+    "README.md": {
+      "sha256": "a4dead9b091d6daab3b44445271e7b39b6e6eacde1e38665dea6d90ad585967a",
+      "bytes": 8439
+    },
+    "renders/01_hero_main.png": {
+      "sha256": "4d815c4980018863c82bc7930d95b7469df3522fde8d2722797941824eef7a8e",
+      "bytes": 1663066
+    },
+    "renders/02_detail_closeup.png": {
+      "sha256": "dfc41434da0ab0739b17edb79902da10021413b396340e31001012a756da0a90",
+      "bytes": 2044099
+    },
+    "renders/03_wireframe_topology.png": {
+      "sha256": "ea63717016487e47e53d2bb13d10ddfcc9a2b586b18ae0141cab1ead14296a2f",
+      "bytes": 1682496
+    },
+    "renders/04_structure_open.png": {
+      "sha256": "0439beb6f7ad17c2230ae884cf6161b49dfe304023bfede225d8ad5dd4fae97f",
+      "bytes": 1593149
+    },
+    "renders/task_b_closed_0deg.png": {
+      "sha256": "f75bad48b15efb31fa842839c48242c17a87181ff92963eb25375b3223cb816c",
+      "bytes": 1484068
+    },
+    "renders/task_b_open_110deg.png": {
+      "sha256": "f6c28733f272544cda646913bb14bdc77941d242b8fff9eec429112b2472b938",
+      "bytes": 1593149
+    },
+    "reports/derived_tasks_report.json": {
+      "sha256": "a3e725f4bcdbd427f069ae6324658515ecef46e8814abda210f0c8c18eca48a0",
+      "bytes": 6591
+    },
+    "reports/gt_audit.json": {
+      "sha256": "929bdde7e507a9fc38cfae00daad8b6e819d3e0c3e4c96cd7b672f0900f57685",
+      "bytes": 3910
+    },
+    "scripts/build_gt.py": {
+      "sha256": "801d59c119bde9ff20c22b11f46e1f582805cdc4712a0ec238da760bb937f329",
+      "bytes": 129904
+    },
+    "scripts/inspect_gt.py": {
+      "sha256": "ed4dc6f56840b37bc673b17a887b4d6141d9ed56e026e93e285c8fa918de9eb2",
+      "bytes": 11552
+    },
+    "scripts/render_views.py": {
+      "sha256": "72d82c1e61731f9e09589628356aab4df009f33917f10483be1aaf9f0cf87fe9",
+      "bytes": 6892
+    },
+    "scripts/verify_derived_tasks.py": {
+      "sha256": "75480eee6afca47524f39cf025fc7c768dcf2867fc60f00ddc013982838d47b6",
+      "bytes": 16432
+    }
+  }
+}

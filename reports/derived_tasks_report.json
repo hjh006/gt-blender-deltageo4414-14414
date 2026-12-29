@@ -1,0 +1,252 @@
+{
+  "project": "DeltaGeo4414",
+  "order_id": 23427,
+  "reference_tag": "#14414",
+  "status": "PASS",
+  "tasks": [
+    {
+      "task": "Task_A_SubComponent_Isolation",
+      "status": "PASS",
+      "baseline_status": "FAIL",
+      "target_status": "PASS",
+      "target_objects_count": 17,
+      "target_objects": [
+        "Tool_01_Ratchet_Driver",
+        "GN_Parametric_Socket_Rail",
+        "Tool_03_Torque_Wrench",
+        "Tool_04_Crescent_Wrench",
+        "Tool_05_Hex_Key_Set",
+        "Tool_06_Vernier_Caliper",
+        "Tool_07_Vice_Grip_Pliers",
+        "Tool_08_Wire_Strippers",
+        "Tool_09_Driver_Bit_Set",
+        "Tool_10_Inspection_Mirror",
+        "Tool_11_Feeler_Gauge",
+        "Tool_12_Extension_Bar",
+        "Tool_13_Stubby_Driver",
+        "Sub_Cam_Hasp_L",
+        "Sub_Cam_Hasp_R",
+        "Sub_Brass_Lock_Staple_L",
+        "Sub_Brass_Lock_Staple_R"
+      ],
+      "metrics": {
+        "baseline_hidden_count": 0,
+        "target_hidden_count": 17,
+        "baseline_visible_meshes": 52,
+        "target_visible_meshes": 35,
+        "baseline_visible_verts": 75454,
+        "target_visible_verts": 53370,
+        "verts_isolated": 22084,
+        "primary_body_bbox_baseline": {
+          "min": [
+            -0.27755,
+            -0.34508,
+            5e-05
+          ],
+          "max": [
+            0.27755,
+            0.34508,
+            0.30106
+          ]
+        },
+        "primary_body_bbox_after": {
+          "min": [
+            -0.27755,
+            -0.34508,
+            5e-05
+          ],
+          "max": [
+            0.27755,
+            0.34508,
+            0.30106
+          ]
+        },
+        "primary_body_bbox_max_delta_m": 0.0
+      },
+      "assertions": {
+        "baseline_fails_target_predicate": true,
+        "target_all_specified_hidden": true,
+        "visible_mesh_count_reduced_exact": true,
+        "visible_vertex_count_reduced_gt_5000": true,
+        "primary_body_bbox_invariant": true,
+        "collection_hierarchy_preserved": true
+      }
+    },
+    {
+      "task": "Task_B_Articulated_3Tier_Unfolding_0_to_110deg",
+      "status": "PASS",
+      "baseline_status": "FAIL",
+      "target_status": "PASS",
+      "metrics": {
+        "closed_0deg": {
+          "angle_deg": 0.0,
+          "unfolded_y_span_m": 0.2024,
+          "base_bbox": {
+            "min": [
+              -0.2672,
+              -0.1038,
+              0.00235
+            ],
+            "max": [
+              0.2672,
+              0.1038,
+              0.10397
+            ]
+          },
+          "tier1_front_bbox": {
+            "min": [
+              -0.26384,
+              -0.1012,
+              0.10335
+            ],
+            "max": [
+              0.26384,
+              8e-05,
+              0.15393
+            ]
+          },
+          "tier1_rear_bbox": {
+            "min": [
+              -0.26384,
+              -8e-05,
+              0.10335
+            ],
+            "max": [
+              0.26384,
+              0.1012,
+              0.15393
+            ]
+          },
+          "tier2_front_bbox": {
+            "min": [
+              -0.26384,
+              -0.1012,
+              0.15235
+            ],
+            "max": [
+              0.26384,
+              8e-05,
+              0.20293
+            ]
+          },
+          "tier2_rear_bbox": {
+            "min": [
+              -0.26384,
+              -8e-05,
+              0.15235
+            ],
+            "max": [
+              0.26384,
+              0.1012,
+              0.20293
+            ]
+          },
+          "t1r_center_y": 0.05056,
+          "t2r_center_y": 0.05056,
+          "t1f_center_y": -0.05056,
+          "t2f_center_y": -0.05056,
+          "caliper_center_y": 0.0465,
+          "strippers_center_y": -0.05,
+          "bone_link1a_r_rot_x_deg": 0.0,
+          "bone_link2a_r_rot_x_deg": 0.0,
+          "bone_lid_r_rot_x_deg": 0.0
+        },
+        "open_110deg": {
+          "angle_deg": 110.0,
+          "unfolded_y_span_m": 0.72162,
+          "base_bbox": {
+            "min": [
+              -0.2672,
+              -0.1038,
+              0.00235
+            ],
+            "max": [
+              0.2672,
+              0.1038,
+              0.10397
+            ]
+          },
+          "tier1_front_bbox": {
+            "min": [
+              -0.26384,
+              -0.24027,
+              0.06764
+            ],
+            "max": [
+              0.26384,
+              -0.13898,
+              0.11822
+            ]
+          },
+          "tier1_rear_bbox": {
+            "min": [
+              -0.26384,
+              0.13898,
+              0.06764
+            ],
+            "max": [
+              0.26384,
+              0.24027,
+              0.11822
+            ]
+          },
+          "tier2_front_bbox": {
+            "min": [
+              -0.26384,
+              -0.36081,
+              0.11769
+            ],
+            "max": [
+              0.26384,
+              -0.25953,
+              0.16827
+            ]
+          },
+          "tier2_rear_bbox": {
+            "min": [
+              -0.26384,
+              0.25953,
+              0.11769
+            ],
+            "max": [
+              0.26384,
+              0.36081,
+              0.16827
+            ]
+          },
+          "t1r_center_y": 0.18962,
+          "t2r_center_y": 0.31017,
+          "t1f_center_y": -0.18962,
+          "t2f_center_y": -0.31017,
+          "caliper_center_y": 0.30611,
+          "strippers_center_y": -0.30961,
+          "bone_link1a_r_rot_x_deg": -96.8,
+          "bone_link2a_r_rot_x_deg": -101.2,
+          "bone_lid_r_rot_x_deg": -168.0
+        },
+        "tier1_rear_disp_y_m": 0.13906,
+        "tier2_rear_disp_y_m": 0.25961,
+        "tier1_front_disp_y_m": 0.13906,
+        "tier2_front_disp_y_m": 0.25961,
+        "caliper_tool_disp_y_m": 0.25961,
+        "strippers_tool_disp_y_m": 0.25961,
+        "before_render": "renders/task_b_closed_0deg.png",
+        "after_render": "renders/task_b_open_110deg.png"
+      },
+      "assertions": {
+        "baseline_0deg_fails_unfolded_predicate": true,
+        "closed_compact_y_span_lt_0_23m": true,
+        "open_110deg_unfolded_y_span_ge_0_68m": true,
+        "tier1_stepped_displacement_ge_0_13m": true,
+        "tier2_stepped_displacement_ge_0_25m": true,
+        "front_rear_symmetry_within_1mm": true,
+        "tier1_clears_base_y": true,
+        "tier2_clears_tier1_y_and_higher_z": true,
+        "linkage_armature_kinematics_active": true,
+        "tools_follow_trays_exact_1to1": true,
+        "before_render_exists": true,
+        "after_render_exists": true
+      }
+    }
+  ]
+}

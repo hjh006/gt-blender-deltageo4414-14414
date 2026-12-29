@@ -1,0 +1,149 @@
+{
+  "project": "DeltaGeo4414",
+  "order_id": 23427,
+  "reference_tag": "#14414",
+  "blender_version": "4.0.2",
+  "blend_file": "DeltaGeo4414.blend",
+  "sha256": "719a9c4c14c81eaed67efdaeca0486d3b4878b0d2e85979fcfbb07f8da13e950",
+  "status": "PASS",
+  "checks": {
+    "exactly_5_collections": true,
+    "all_collections_non_empty": true,
+    "zero_stray_root_objects": true,
+    "missing_files_zero": true,
+    "zero_external_paths": true,
+    "live_modifiers_ge_28": true,
+    "live_modifiers_ge_24": true,
+    "distinct_meshes_ge_28": true,
+    "core_object_modifiers_ge_3": true,
+    "geometry_nodes_live_and_parametric": true,
+    "armature_and_drivers_verified": true,
+    "cycles_cpu_no_denoising": true,
+    "four_preset_cameras": true,
+    "zero_blend1_backups": true,
+    "zero_paid_addons": true,
+    "zero_pii_or_secrets": true,
+    "sha256_computed": true,
+    "sha256_matches_SHA256SUMS": true
+  },
+  "metrics": {
+    "collections": [
+      "01_Primary_Body",
+      "02_Sub_Components",
+      "03_Rig_And_Nodes",
+      "04_Procedural_Shaders",
+      "05_Studio_Rig"
+    ],
+    "collection_object_counts": {
+      "01_Primary_Body": 14,
+      "02_Sub_Components": 37,
+      "03_Rig_And_Nodes": 3,
+      "04_Procedural_Shaders": 10,
+      "05_Studio_Rig": 9
+    },
+    "stray_root_objects": [],
+    "total_mesh_objects": 63,
+    "renderable_mesh_objects": 53,
+    "total_live_modifiers": 92,
+    "modifier_breakdown": {
+      "MIRROR": 14,
+      "SOLIDIFY": 11,
+      "BEVEL": 51,
+      "WEIGHTED_NORMAL": 7,
+      "SUBSURF": 3,
+      "NODES": 1,
+      "ARRAY": 5
+    },
+    "core_object": "Chest_Base_Body",
+    "core_object_modifiers": [
+      "MIRROR",
+      "SOLIDIFY",
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "geometry_nodes_object": "GN_Parametric_Socket_Rail",
+    "geometry_nodes_tree": "GN_SocketRailGenerator",
+    "geometry_nodes_parameters": [
+      {
+        "name": "Socket Count",
+        "identifier": "Socket_1",
+        "socket_type": "NodeSocketInt",
+        "value": 10
+      },
+      {
+        "name": "Socket Spacing",
+        "identifier": "Socket_2",
+        "socket_type": "NodeSocketFloat",
+        "value": 0.032
+      },
+      {
+        "name": "Base Socket Radius",
+        "identifier": "Socket_3",
+        "socket_type": "NodeSocketFloat",
+        "value": 0.008
+      },
+      {
+        "name": "Radius Step",
+        "identifier": "Socket_4",
+        "socket_type": "NodeSocketFloat",
+        "value": 0.00072
+      },
+      {
+        "name": "Base Socket Height",
+        "identifier": "Socket_5",
+        "socket_type": "NodeSocketFloat",
+        "value": 0.03
+      },
+      {
+        "name": "Height Step",
+        "identifier": "Socket_6",
+        "socket_type": "NodeSocketFloat",
+        "value": 0.0018
+      },
+      {
+        "name": "Rail Width",
+        "identifier": "Socket_7",
+        "socket_type": "NodeSocketFloat",
+        "value": 0.022
+      }
+    ],
+    "geometry_nodes_evaluated_verts": 3096,
+    "geometry_nodes_evaluated_polys": 1692,
+    "armature_object": "Armature_MechanicChest_3Tier",
+    "armature_bones": 17,
+    "armature_drivers": 20,
+    "controller_property_hinge_angle": 72.0,
+    "materials_count": 12,
+    "cameras": [
+      "Cam_01_Hero",
+      "Cam_02_Closeup",
+      "Cam_03_Topology",
+      "Cam_04_Structure"
+    ],
+    "lights": [
+      "Light_Fill_CoolBlue",
+      "Light_Front_DetailKick",
+      "Light_Key_OverheadStrip",
+      "Light_Rim_WarmAmber"
+    ],
+    "missing_files": 0,
+    "external_paths": [],
+    "render_engine": "CYCLES",
+    "cycles_device": "CPU",
+    "cycles_use_denoising": false,
+    "cycles_samples": 96,
+    "resolution": [
+      1280,
+      720
+    ],
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast"
+  },
+  "provenance": {
+    "checked": true,
+    "blend1_files": [],
+    "paid_addons_detected": [],
+    "pii_hits": [],
+    "sha256_matches_SHA256SUMS": true
+  }
+}
